@@ -1,0 +1,22 @@
+{
+    "no_final_file": "aucun fichier de sortie final",
+    "worker_didnt_start": "impossible de démarrer un worker de traitement",
+
+    "generic_error": "le worker de traitement a planté, voir la console pour les détails",
+
+    "fetch.crashed": "le worker de récupération a planté, voir la console pour les détails",
+    "fetch.bad_response": "impossible d'accéder au tunnel de fichier",
+    "fetch.no_file_reader": "impossible d'écrire un fichier en cache",
+    "fetch.empty_tunnel": "le tunnel de fichier est vide, réessayez dans quelques minutes",
+    "fetch.corrupted_file": "le fichier n'a pas été téléchargé entièrement, réessayez",
+    "fetch.network_error": "le téléchargement a été interrompu par un problème réseau",
+
+    "ffmpeg.probe_failed": "impossible de sonder ce fichier, il peut être non supporté ou corrompu",
+    "ffmpeg.out_of_memory": "pas assez de mémoire disponible, impossible de continuer",
+    "ffmpeg.no_input_format": "le format du fichier n'est pas supporté",
+    "ffmpeg.no_input_type": "le type du fichier n'est pas supporté",
+    "ffmpeg.crashed": "le worker ffmpeg a planté, voir la console pour les détails",
+    "ffmpeg.no_render": "le rendu ffmpeg est vide, quelque chose de très étrange s'est passé",
+    "ffmpeg.no_args": "le worker ffmpeg n'a pas reçu les arguments requis",
+    "ffmpeg.no_audio_channel": "cette vidéo n'a pas de piste audio, rien à faire"
+}

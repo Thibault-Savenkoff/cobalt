@@ -1,0 +1,11 @@
+{
+    "import.no_data": "il n'y a aucun paramètre à charger depuis ce fichier. êtes-vous sûr que c'est le bon ?",
+    "import.invalid": "ce fichier n'a pas de paramètres cobalt valides à importer. êtes-vous sûr que c'est le bon ?",
+    "import.unknown": "impossible de charger les données du fichier. il peut être corrompu ou avoir un mauvais format. voici l'erreur que j'ai reçue :\n\n{{ value }}",
+
+    "tunnel.probe": "impossible de tester ce tunnel. votre navigateur ou configuration réseau peut bloquer l'accès à l'un des serveurs cobalt. êtes-vous sûr de ne pas avoir d'extensions de navigateur bizarres ?",
+
+    "captcha_too_long": "cloudflare turnstile prend trop de temps pour vérifier que vous n'êtes pas un bot. réessayez, mais si cela prend encore beaucoup trop de temps, vous pouvez essayer : désactiver les extensions de navigateur bizarres, changer de réseau, utiliser un navigateur différent, ou vérifier votre appareil pour des malwares.",
+
+    "pipeline.missing_response_data": "l'instance de traitement n'a pas retourné les informations de fichier requises, donc je ne peux pas créer un pipeline de traitement local pour vous. réessayez dans quelques secondes et signalez le problème s'il persiste !"
+}

@@ -1,0 +1,7 @@
+{
+    "title": "glissez ou sélectionnez un fichier",
+    "title.multiple": "glissez ou sélectionnez des fichiers",
+    "title.drop": "déposez le fichier ici !",
+    "title.drop.multiple": "déposez les fichiers ici !",
+    "accept": "formats supportés : {{ formats }}."
+}

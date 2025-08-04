@@ -21,7 +21,8 @@ const exposeLibAV: PluginOption = (() => {
                 const filename = basename(req.url).split('?')[0];
                 if (!filename) return next();
 
-                const [file] = await glob(join(IMPUT_MODULE_DIR, '/**/dist/', filename));
+                const globPattern = join(IMPUT_MODULE_DIR, '**/dist/', filename).replace(/\\/g, '/');
+                const [file] = await glob(globPattern);
                 if (!file) return next();
 
                 const fileType = mime.getType(filename);
@@ -91,7 +92,7 @@ const checkDefaultApiEnv = (): PluginOption => ({
 export default defineConfig({
     plugins: [
         checkDefaultApiEnv(),
-        basicSSL(),
+        // basicSSL(), // Commenté temporairement pour utiliser HTTP
         sveltekit(),
         enableCOEP,
         exposeLibAV,

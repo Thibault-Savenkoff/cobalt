@@ -1,0 +1,35 @@
+{
+    "page.general": "qu'est-ce que cobalt ?",
+
+    "page.community": "communauté et support",
+
+    "page.privacy": "politique de confidentialité",
+    "page.terms": "conditions et éthique",
+    "page.credits": "remerciements et licences",
+
+    "heading.general": "conditions générales",
+    "heading.licenses": "licences",
+    "heading.summary": "meilleure façon de sauvegarder ce que vous aimez",
+    "heading.privacy_efficiency": "confidentialité et efficacité de pointe",
+    "heading.community": "communauté ouverte",
+    "heading.local": "traitement local",
+    "heading.saving": "sauvegarde",
+    "heading.encryption": "chiffrement",
+    "heading.plausible": "analyse de trafic anonyme",
+    "heading.cloudflare": "confidentialité et sécurité web",
+    "heading.responsibility": "responsabilités de l'utilisateur",
+    "heading.abuse": "signaler un abus",
+    "heading.motivation": "motivation",
+    "heading.testers": "testeurs bêta",
+    "heading.partners": "partenaires",
+
+    "support.github": "consultez le code source de cobalt, contribuez aux modifications ou signalez des problèmes",
+    "support.discord": "discutez avec la communauté et les développeurs de cobalt ou demandez de l'aide",
+    "support.twitter": "suivez les mises à jour et le développement de cobalt sur votre timeline Twitter",
+    "support.telegram": "restez au courant des dernières mises à jour de cobalt via un canal Telegram",
+    "support.bluesky": "suivez les mises à jour et le développement de cobalt sur votre fil Bluesky",
+
+    "support.description.issue": "si vous voulez signaler un bug ou un autre problème récurrent, faites-le s'il vous plaît sur GitHub.",
+    "support.description.help": "utilisez Discord pour toutes les autres questions. décrivez le problème correctement dans #cobalt-support ou personne ne pourra vous aider.",
+    "support.description.best-effort": "tout support est fait de bonne foi et n'est pas garanti, une réponse peut prendre du temps."
+}

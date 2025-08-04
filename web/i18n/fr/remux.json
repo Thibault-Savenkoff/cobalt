@@ -1,0 +1,8 @@
+{
+    "bullet.purpose.title": "que fait le remux ?",
+    "bullet.purpose.description": "le remux corrige tous les problèmes avec le conteneur de fichier, comme les informations de temps manquantes. il aide à augmenter la compatibilité avec les anciens logiciels, comme vegas pro et windows media player.",
+    "bullet.explainer.title": "comment ça marche ?",
+    "bullet.explainer.description": "le remuxage prend les données de codec existantes et les copie dans un nouveau conteneur média. c'est sans perte ; les données média ne sont pas ré-encodées.",
+    "bullet.privacy.title": "traitement sur l'appareil",
+    "bullet.privacy.description": "cobalt remuxe les fichiers localement. les fichiers ne quittent jamais votre appareil, donc le traitement est presque instantané."
+}

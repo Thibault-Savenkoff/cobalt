@@ -1,0 +1,161 @@
+{
+    "page.appearance": "apparence",
+    "page.privacy": "confidentialité",
+    "page.video": "vidéo",
+    "page.audio": "audio",
+    "page.metadata": "métadonnées",
+    "page.advanced": "avancé",
+    "page.debug": "infos pour les nerds",
+    "page.instances": "instances",
+    "page.local": "traitement local",
+    "page.accessibility": "accessibilité",
+
+    "theme": "thème",
+    "theme.auto": "auto",
+    "theme.light": "clair",
+    "theme.dark": "sombre",
+    "theme.description": "le thème auto alterne entre les thèmes clair et sombre selon le mode d'affichage de votre appareil.",
+
+    "video.quality": "qualité vidéo",
+    "video.quality.max": "8k+",
+    "video.quality.2160": "4k",
+    "video.quality.1440": "1440p",
+    "video.quality.1080": "1080p",
+    "video.quality.720": "720p",
+    "video.quality.480": "480p",
+    "video.quality.360": "360p",
+    "video.quality.240": "240p",
+    "video.quality.144": "144p",
+    "video.quality.description": "si la qualité vidéo préférée n'est pas disponible, la meilleure suivante est choisie à la place.",
+
+    "video.youtube.codec": "codec vidéo YouTube préféré",
+    "video.youtube.codec.description": "h264 : meilleure compatibilité, qualité moyenne. qualité max 1080p. \nav1 : meilleure qualité et efficacité. supporte 8k & HDR. \nvp9 : même qualité qu'av1, mais fichier ~2x plus gros. supporte 4k & HDR.\n\nav1 et vp9 ne sont pas largement supportés, vous pourriez devoir utiliser un logiciel supplémentaire pour les lire/éditer. cobalt choisit le meilleur codec suivant si le préféré n'est pas disponible.",
+
+    "video.youtube.container": "conteneur de fichier YouTube",
+    "video.youtube.container.description": "quand \"auto\" est sélectionné, cobalt choisira le meilleur conteneur automatiquement selon le codec sélectionné : mp4 pour h264 ; webm pour vp9/av1.",
+
+    "video.youtube.hls": "formats HLS YouTube",
+    "video.youtube.hls.title": "préférer HLS pour vidéo et audio",
+    "video.youtube.hls.description": "seulement les codecs h264 et vp9 sont disponibles dans ce mode. le codec audio original est aac, il est ré-encodé pour la compatibilité, la qualité audio peut être légèrement moins bonne que l'équivalent non-HLS.\n\ncette option est expérimentale, elle peut disparaître ou changer dans le futur.",
+
+    "video.twitter.gif": "twitter/x",
+    "video.twitter.gif.title": "convertir les vidéos en boucle en GIF",
+    "video.twitter.gif.description": "la conversion GIF est inefficace, le fichier converti peut être ridiculement gros et de faible qualité.",
+
+    "video.h265": "codec vidéo haute efficacité",
+    "video.h265.title": "autoriser h265 pour les vidéos",
+    "video.h265.description": "permet de télécharger des vidéos depuis des plateformes comme tiktok et xiaohongshu en meilleure qualité au coût de la compatibilité.",
+
+    "audio.format": "format audio",
+    "audio.format.best": "meilleur",
+    "audio.format.mp3": "mp3",
+    "audio.format.ogg": "ogg",
+    "audio.format.wav": "wav",
+    "audio.format.opus": "opus",
+    "audio.format.description": "tous les formats sauf \"meilleur\" sont convertis depuis le format source, il y aura une perte de qualité. quand le format \"meilleur\" est sélectionné, l'audio est gardé dans son format original quand c'est possible.",
+
+    "audio.bitrate": "débit audio",
+    "audio.bitrate.kbps": "kb/s",
+    "audio.bitrate.description": "le débit est appliqué seulement lors de la conversion audio vers un format avec perte. cobalt ne peut pas améliorer la qualité audio source, donc choisir un débit au-dessus de 128kbps peut gonfler la taille du fichier sans différence audible. la qualité perçue peut varier selon le format.",
+
+    "audio.youtube.dub": "piste audio YouTube",
+    "audio.youtube.dub.title": "langue de doublage préférée",
+    "audio.youtube.dub.description": "cobalt utilisera une piste audio doublée pour la langue sélectionnée si elle est disponible. sinon, l'original sera utilisé à la place.",
+    "youtube.dub.original": "original",
+
+    "subtitles": "sous-titres",
+    "subtitles.title": "langue de sous-titres préférée",
+    "subtitles.description": "cobalt ajoutera des sous-titres au fichier téléchargé dans la langue préférée s'ils sont disponibles.\n\ncertains services n'ont pas de sélection de langue, et si c'est le cas, cobalt ajoutera la seule piste de sous-titres disponible si vous avez une langue sélectionnée.",
+    "subtitles.none": "aucun",
+
+    "audio.youtube.better_audio": "qualité audio YouTube",
+    "audio.youtube.better_audio.title": "préférer une meilleure qualité",
+    "audio.youtube.better_audio.description": "cobalt essaiera de choisir l'audio de meilleure qualité en mode audio. il peut ne pas être disponible selon la réponse de YouTube, le trafic actuel et l'état du serveur. les instances personnalisées peuvent ne pas supporter cette option.",
+
+    "audio.tiktok.original": "tiktok",
+    "audio.tiktok.original.title": "télécharger le son original",
+    "audio.tiktok.original.description": "cobalt téléchargera le son de la vidéo sans aucun changement par l'auteur du post.",
+
+    "metadata.filename": "style de nom de fichier",
+    "metadata.filename.classic": "classique",
+    "metadata.filename.basic": "basique",
+    "metadata.filename.pretty": "joli",
+    "metadata.filename.nerdy": "nerd",
+    "metadata.filename.description": "le style de nom de fichier sera seulement utilisé pour les fichiers tunnelés par cobalt. certains services ne supportent pas les styles de nom de fichier autres que classique.",
+
+    "metadata.filename.preview.video": "Titre Vidéo - Auteur Vidéo",
+    "metadata.filename.preview.audio": "Titre Audio - Auteur Audio",
+    "filename.preview_desc.video": "aperçu fichier vidéo",
+    "filename.preview_desc.audio": "aperçu fichier audio",
+
+    "metadata.file": "métadonnées de fichier",
+    "metadata.disable.title": "désactiver les métadonnées de fichier",
+    "metadata.disable.description": "le titre, l'artiste et autres infos ne seront pas ajoutés au fichier.",
+
+    "saving.title": "méthode de sauvegarde",
+    "saving.ask": "demander",
+    "saving.download": "télécharger",
+    "saving.share": "partager",
+    "saving.copy": "copier",
+    "saving.description": "façon préférée de sauvegarder le fichier ou lien depuis cobalt. si la méthode préférée n'est pas disponible ou que quelque chose va mal, cobalt vous demandera quoi faire ensuite.",
+
+    "accessibility.visual": "visuel",
+    "accessibility.haptics": "haptique",
+    "accessibility.behavior": "comportement",
+
+    "accessibility.transparency.title": "réduire la transparence visuelle",
+    "accessibility.transparency.description": "la transparence des surfaces sera réduite et tous les effets de flou seront désactivés. peut aussi améliorer les performances de l'interface sur des appareils moins puissants.",
+    "accessibility.motion.title": "réduire le mouvement",
+    "accessibility.motion.description": "les animations et transitions seront désactivées quand c'est possible.",
+    "accessibility.haptics.title": "désactiver l'haptique",
+    "accessibility.haptics.description": "tous les effets haptiques seront désactivés.",
+    "accessibility.auto_queue.title": "ne pas ouvrir la file automatiquement",
+    "accessibility.auto_queue.description": "la file de traitement ne sera pas ouverte automatiquement quand un nouvel élément y est ajouté. le progrès sera toujours affiché et vous pourrez toujours l'ouvrir manuellement.",
+
+    "language": "langue",
+    "language.auto.title": "sélection automatique",
+    "language.auto.description": "cobalt utilisera la langue par défaut de votre navigateur si la traduction est disponible. sinon, l'anglais sera utilisé à la place.",
+    "language.preferred.title": "langue préférée",
+    "language.preferred.description": "cette langue sera utilisée quand la sélection automatique est désactivée. tout texte qui n'est pas traduit sera affiché en anglais.\n\ncertaines langues utilisent des traductions communautaires, elles peuvent être inexactes ou incomplètes.",
+
+    "privacy.analytics": "analyse de trafic anonyme",
+    "privacy.analytics.title": "ne pas contribuer aux analyses",
+    "privacy.analytics.description": "les analyses de trafic anonymes sont nécessaires pour obtenir un nombre approximatif d'utilisateurs actifs de cobalt. aucune information identifiable sur vous n'est jamais stockée. toutes les données traitées sont anonymisées et agrégées.\n\nnous utilisons une instance plausible auto-hébergée qui n'utilise pas de cookies et est entièrement conforme au GDPR, CCPA et PECR.",
+    "privacy.analytics.learnmore": "en savoir plus sur l'engagement de plausible envers la confidentialité.",
+
+    "privacy.tunnel": "tunneling",
+    "privacy.tunnel.title": "toujours tunneler les fichiers",
+    "privacy.tunnel.description": "cobalt cachera votre adresse IP, les infos du navigateur et contournera les restrictions du réseau local. quand activé, les fichiers auront aussi des noms de fichiers lisibles qui seraient autrement du charabia.",
+
+    "advanced.debug": "débogage",
+    "advanced.debug.title": "activer les fonctionnalités pour nerds",
+    "advanced.debug.description": "vous donne un accès facile aux infos de l'app qui peuvent être utiles pour le débogage. activer ceci n'affecte la fonctionnalité de cobalt d'aucune façon.",
+
+    "processing.community": "instances communautaires",
+    "processing.enable_custom.title": "utiliser un serveur de traitement personnalisé",
+    "processing.enable_custom.description": "cobalt utilisera une instance de traitement personnalisée si vous le choisissez. même si cobalt a des mesures de sécurité en place, nous ne sommes pas responsables de tout dommage fait via une instance communautaire, car nous n'avons aucun contrôle sur elles.\n\nveuillez être attentifs aux instances que vous utilisez et assurez-vous qu'elles sont hébergées par des personnes de confiance.",
+
+    "processing.access_key": "clé d'accès d'instance",
+    "processing.access_key.title": "utiliser une clé d'accès d'instance",
+    "processing.access_key.description": "cobalt utilisera cette clé pour faire des requêtes à l'instance de traitement au lieu d'autres méthodes d'authentification. assurez-vous que l'instance supporte les clés API !",
+
+    "processing.custom_instance.input.alt_text": "domaine d'instance personnalisée",
+    "processing.access_key.input.alt_text": "clé d'accès u-u-i-d",
+
+    "advanced.settings_data": "données de paramètres",
+    "advanced.local_storage": "stockage local",
+
+    "local.saving": "traitement média local",
+    "local.saving.description": "lors du téléchargement de médias, le remuxage et transcodage seront faits sur l'appareil au lieu du cloud. vous verrez un progrès détaillé dans la file de traitement.\n\ndésactivé : le traitement local ne sera pas utilisé. les instances de traitement peuvent forcer le traitement local, donc cette option peut ne pas avoir d'effet.\npréféré : les médias qui nécessitent un traitement supplémentaire seront téléchargés via la file de traitement, mais le reste des médias sera téléchargé par le gestionnaire de téléchargement de votre navigateur.\nforcé : tous les médias seront toujours proxifiés et téléchargés via la file de traitement.\n\nles fonctionnalités exclusives sur l'appareil ne sont pas affectées par ce paramètre, elles s'exécutent toujours localement.",
+    "local.saving.disabled": "désactivé",
+    "local.saving.preferred": "préféré",
+    "local.saving.forced": "forcé",
+
+    "local.webcodecs": "webcodecs",
+    "local.webcodecs.title": "utiliser webcodecs pour le traitement sur l'appareil",
+    "local.webcodecs.description": "lors du décodage ou encodage de fichiers, cobalt essaiera d'utiliser webcodecs. cette fonctionnalité permet un traitement de fichiers média accéléré par GPU, ce qui signifie que tout décodage et encodage sera beaucoup plus rapide.\n\nla disponibilité et stabilité de cette fonctionnalité dépend des capacités de votre appareil et navigateur. des choses peuvent casser ou ne pas fonctionner correctement.",
+
+    "tabs": "navigation",
+    "tabs.hide_remux": "masquer l'onglet remux",
+    "tabs.hide_remux.description": "si vous n'utilisez pas l'outil remux, vous pouvez le masquer de la barre de navigation."
+}

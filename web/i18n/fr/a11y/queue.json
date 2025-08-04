@@ -1,0 +1,5 @@
+{
+    "status.default": "file de traitement",
+    "status.completed": "file de traitement. toutes les tâches sont terminées.",
+    "status.ongoing": "file de traitement. tâches en cours."
+}

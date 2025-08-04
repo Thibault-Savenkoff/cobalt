@@ -1,0 +1,16 @@
+{
+    "title": "file de traitement",
+    "stub": "rien ici pour l'instant, juste nous deux.\nessayez de télécharger quelque chose !",
+
+    "state.waiting": "en attente",
+    "state.retrying": "nouvelle tentative",
+    "state.starting": "démarrage",
+
+    "state.starting.fetch": "démarrage du téléchargement",
+    "state.starting.remux": "démarrage du remuxage",
+    "state.starting.encode": "démarrage du transcodage",
+
+    "state.running.remux": "remuxage",
+    "state.running.fetch": "téléchargement",
+    "state.running.encode": "transcodage"
+}
